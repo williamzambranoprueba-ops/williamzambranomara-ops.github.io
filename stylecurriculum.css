@@ -1,0 +1,39 @@
+body {
+    font-family: "Times New Roman", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 15px;
+    background-color: #3dfdb0;
+    color: #080808;
+}
+
+header {
+    background-color: #00a6ff;
+    color: white;
+    padding: 13px 0;
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+header img {
+    width: 160px ;
+    height: 140px;
+    border: 2px solid rgb(255, 255, 255);
+    margin-bottom: 1rem;
+}
+
+h2 {
+    color: #f30808;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 0.5rem;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 1rem 0;
+}
